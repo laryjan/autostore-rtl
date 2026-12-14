@@ -1,0 +1,46 @@
+/* ---------------------------------------------------
+SIDEBAR STYLE
+----------------------------------------------------- */
+#sidebar {
+width: 300px;position: fixed;top: 0;left: -300px;height: 100vh;z-index:9999;background:#fff;transition: all 0.3s;overflow-y: scroll;box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);}
+
+#sidebar .dropdown-item { border:0;}
+#sidebar .dropdown-item:hover {background:#ea1c26; color:#fff}
+#sidebar .dropdown-toggle {color:#000;}
+
+#sidebar  .list-unstyled li { border-bottom:dotted 1px #ccc}
+
+
+#sidebar.active {left:0;}
+#dismiss {width: 35px;height: 35px;line-height:35px;text-align:center;background:#ea1c26;position:absolute;top: 10px;right: 10px;cursor: pointer;-webkit-transition: all 0.3s;-o-transition: all 0.3s;transition: all 0.3s; border-radius:100px; color:#fff}
+#dismiss:hover {background:#000;color:#ea1c26;}
+.overlay {display: none;position: fixed;width: 100vw;height: 100vh;background: rgba(0, 0, 0, 0.7);
+z-index: 998;opacity: 0;transition: all 0.5s ease-in-out; top:0;}
+.overlay.active {display: block;opacity:1;}
+
+#sidebar .sidebar-header {padding:10px 20px; background:#1e1e1e;}
+
+#sidebar ul.components { padding:0;position:relative}
+
+#sidebar ul p {color:#fff;padding:10px;}
+
+#sidebar ul li .active {background:#000; color:#fff;}
+
+#sidebar ul li a {padding:8px 10px;font-size:.8em;display:block; position:relative;}
+#sidebar h5 {background:#ea1c26; color:#fff; margin:0; padding:12px 10px; font-size:12px; font-weight:700}
+
+#sidebar .dropdown-toggle::after {
+display: block;
+position: absolute; top:18px;
+transform: translateY(-50%);     padding: 0 10px;
+}
+
+
+#sidebar .dropdown-toggle::after {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    content: "\f107";}

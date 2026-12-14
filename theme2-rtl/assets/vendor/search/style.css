@@ -1,0 +1,84 @@
+.button {
+display: inline-block;
+margin: 4px 2px;
+background-color: #fff;
+font-size: 14px;
+padding-left: 32px;
+padding-right: 32px;
+text-align: center;
+color:#333;
+text-decoration: none;
+cursor: pointer;
+-moz-user-select: none;
+-khtml-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+user-select: none;
+}
+
+.button:hover {
+transition-duration: 0.4s;
+-moz-transition-duration: 0.4s;
+-webkit-transition-duration: 0.4s;
+-o-transition-duration: 0.4s;
+background-color:#ea1c26; color:#fff;}
+
+.search-container {
+position: relative;
+display: inline-block;
+margin:0; 
+height: 39px;
+width:39px;
+vertical-align: bottom; border-radius:100px;}
+
+.mglass {
+display: inline-block;pointer-events: none; }
+
+.searchbutton {
+position: absolute;
+font-size: 22px;
+width:100%;margin:0; padding: 0; border-radius:100px;}
+
+.searchbutton {
+transition-duration: 0.4s;
+-moz-transition-duration: 0.4s;
+-webkit-transition-duration: 0.4s;
+-o-transition-duration: 0.4s;
+color:#333}
+
+.search:focus{
+transition-duration: 0.4s;
+-moz-transition-duration: 0.4s;
+-webkit-transition-duration: 0.4s;
+-o-transition-duration: 0.4s;
+color:#333!important;
+}
+
+.search {
+position: absolute;
+left: 49px;
+outline: none;
+border: none;
+padding: 0;
+width: 0;
+height: 100%;
+z-index: 10;
+transition-duration: 0.4s;
+-moz-transition-duration: 0.4s;
+-webkit-transition-duration: 0.4s;
+-o-transition-duration: 0.4s; height:40px; color:#333;
+}
+
+.search:focus {
+width:300px; /* Bar width+1px */
+padding: 0 16px 0 0;
+}
+
+.expandright {
+left:auto;
+right:44px; /* Button width-1px */
+}
+
+.expandright:focus {
+padding: 0 0 0 16px; color:#333; border-radius:100px;  border: solid 1px #333;
+}
